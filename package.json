@@ -9,7 +9,7 @@
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "deploy": "nom run build && scp -r ./dist/* cepwatchcm@wtwr.wild1.net:/home/cepwatchcm/frontend"
+    "deploy": "npm run build && scp -r ./dist/* cepwatchcm@wtwr.wild1.net:/home/cepwatchcm/frontend"
   },
   "dependencies": {
     "react": "^18.3.1",

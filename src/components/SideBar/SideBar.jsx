@@ -1,7 +1,6 @@
 import "./SideBar.css";
 import { useContext } from "react";
 import CurrentUserContext from "../../Context/CurrentUserContext";
-import sideBarAvatar from "../../assets/sidebar-avatar.png";
 
 function SideBar({ handleSignOut, onEditProfile }) {
   const currentUser = useContext(CurrentUserContext);
